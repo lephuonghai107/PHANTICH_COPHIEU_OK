@@ -62,3 +62,26 @@ mẫu là mạnh, khác mẫu là yếu.
   svck, (i)(ii)(iii), hỗ trợ bởi/tuy nhiên/bù đắp; không khẩu ngữ, không ẩn dụ.
 - Không bịa số: số suy ra ghi công thức/giả định; thiếu dữ kiện gốc (dư nợ,
   khấu hao thực, chi tiết vốn lưu động) ghi giới hạn ngoài báo cáo.
+
+## Đoạn văn phân tích chuyên sâu — bắt buộc mọi trang
+
+Yêu cầu người dùng 29/12/2026, áp dụng cho tất cả các slide từ trang bìa đến
+disclaimer, không ngoại lệ:
+
+- Phần phân tích trình bày thành đoạn văn phân tích chuyên sâu, có cơ sở số
+  liệu và cơ chế nhân quả rõ, không sáo rỗng, không câu chung chung không
+  gắn với doanh nghiệp/ngành đang phân tích.
+- Nội dung phải có insight thật — điểm nhìn rút ra từ số liệu mà người đọc
+  chưa thấy ngay — lồng ghép tự nhiên vào đoạn văn. Tuyệt đối không ghi chữ
+  "insights"/"insight" hay nhãn tương tự vào báo cáo.
+- Mỗi đoạn đi theo chuỗi: hiện tượng → nguyên nhân/cơ chế → số liệu chứng
+  minh → hệ quả cho lợi nhuận/dòng tiền/định giá → ngưỡng theo dõi. Kết luận
+  có số ở đầu đoạn, bold chỉ cụm dẫn chính.
+- Bìa: câu luận điểm là một kết luận phân tích có số và cơ chế, không khẩu
+  hiệu. Trang 2: luận điểm là đoạn văn/bullet phân tích sâu có cơ sở, không
+  liệt kê tính từ. Mục lục: dòng kết luận có số. Trang ngăn chương, trang
+  rủi ro, phụ lục và disclaimer cũng viết bằng đoạn văn chuyên nghiệp, có
+  cơ sở, không văn mẫu sáo rỗng.
+- Cấm: câu sáo rỗng kiểu "triển vọng tích cực nhờ nhiều yếu tố thuận lợi"
+  mà không nêu yếu tố, số liệu và cơ chế; tính từ thay cho bằng chứng; lặp
+  lại số trên đồ thị mà không diễn giải ý nghĩa đầu tư.

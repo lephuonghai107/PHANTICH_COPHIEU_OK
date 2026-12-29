@@ -88,3 +88,7 @@ Mọi báo cáo cổ phiếu trình bày theo
 29/12/2026): giống mẫu là mạnh, khác mẫu là yếu; chữ lớn hai cột, đồ thị khổ
 lớn nửa dưới, phân tích sâu theo chuỗi động lực → chỉ tiêu → ngưỡng, cầu nối
 biên, kinh tế học đơn vị, độ nhạy định lượng, định giá đa phương pháp.
+- Phần phân tích mọi trang, từ bìa đến disclaimer, phải là đoạn văn phân
+  tích chuyên sâu có cơ sở, không sáo rỗng, insight lồng ghép tự nhiên và
+  không ghi chữ "insights" vào báo cáo (yêu cầu bắt buộc 29/12/2026, chi
+  tiết trong `docs/CHUAN_TRINH_BAY_VA_PHAN_TICH.md`).
