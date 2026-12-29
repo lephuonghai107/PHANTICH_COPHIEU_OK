@@ -71,7 +71,7 @@ cả sáu và tự chấm 90/100. Số khóa mới thay thế phần trên khi x
 - Chi phí bán hàng/quản lý 2027F 3,20% doanh thu (thực tế 9T2026 3,47%:
   bán hàng 4.755 + quản lý 1.155 = 5.910 tỷ đồng); stress giữ 3,47% EPS
   khoảng 3.129 đ/cp. Bỏ giả định 2,2% của v6–v10.
-- LNST lõi mẹ 2027F 26.980 tỷ đồng, EPS lõi mẹ 3.196 đ/cp; mục tiêu MUA
+- LNST lõi mẹ 2027F 26.980 tỷ đồng, EPS lõi mẹ 3.196 đ/cp; mục tiêu KHẢ QUAN
   26.900 đ/cp kỳ hạn 12 tháng, tiềm năng +51,1% so với 17.800 đ/cp, vùng
   tích lũy 16.500–19.000 đ/cp. LNST lõi mẹ 2028F 30.156 tỷ, EPS 3.572 đ/cp.
 - Nợ ròng thực tế 30/09/2026: 59.610 tỷ đồng (vay 105.737, tiền 6.853,
@@ -81,3 +81,10 @@ cả sáu và tự chấm 90/100. Số khóa mới thay thế phần trên khi x
 - Khoảng tham chiếu nguồn 22.600–38.900 đ/cp, trung vị 32.700 đ/cp.
 - Bài học: quét số cũ toàn báo cáo gồm đồ thị trước bàn giao; mọi tỷ lệ
   chi phí dự phóng phải có cầu nối từ thực tế gần nhất.
+
+## Cập nhật v15 (29/12/2026)
+
+- Quan điểm chỉ dùng KHẢ QUAN thay MUA toàn bộ báo cáo; mục tiêu 26.900
+  đ/cp, tiềm năng +51,1%, vùng tích lũy 16.500–19.000 đ/cp giữ nguyên.
+- Mục lục trang 3 dựng lại hoàn chỉnh, dải trang đúng 50 trang; bỏ đoạn
+  chuyên viên phân tích/thời hạn khuyến nghị/xung đột lợi ích trang liên hệ.
