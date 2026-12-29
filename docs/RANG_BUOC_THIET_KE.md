@@ -10,3 +10,10 @@
 8. Ngôn ngữ tự nhiên, không thuật ngữ Anh khó hiểu; insight và hàm ý lồng trong đoạn văn.
 9. Không chữ đè đồ thị/chân trang, không nội dung mới đè nội dung cũ, số trang tuần tự, trang liên hệ/khuyến cáo không số trang.
 10. Không ghi tên công ty chứng khoán khác làm nguồn trên slide. Không ghi đè file gốc/bản chính người dùng chọn; bản nâng cấp tệ hơn phải trả lại bản cũ; hướng mới làm mẫu duyệt trước khi áp toàn bộ.
+11. Flow chương mục theo chuẩn BCM 45 trang (`docs/CHUAN_TRINH_BAY_BCM_45_TRANG.md`): bìa → trang 2 tóm tắt đầu tư → mục lục → giới thiệu doanh nghiệp → cơ cấu sở hữu → mô hình kinh doanh → hệ sinh thái → chuỗi giá trị → vị thế ngành/cạnh tranh → tài chính → triển vọng/dự phóng → luận điểm → định giá/khuyến nghị → rủi ro/kiểm chứng riêng → phụ lục → liên hệ/khuyến cáo không số trang.
+12. Trang 2 tóm tắt đầu tư: không tiêu đề kết luận, không đồ thị; góc trái thông tin cổ phiếu + quan điểm, cột phải khuyến nghị → luận điểm → bảng dự phóng kèm YoY ở dưới cùng; không thang biến động giá trị mỗi cổ phiếu, không note đếm luận điểm.
+13. Mục lục là kết luận tích cực có số; mục tóm tắt đầu tư không ghi dòng tài sản gộp/giá mục tiêu.
+14. Logo ASEAN Securities dùng đúng ảnh người dùng cung cấp, giữ tỷ lệ; bìa hòa trực tiếp vào background không hộp nền trắng, đầu trang nội dung góc phải.
+15. Đồ thị bị co nhỏ quá mức thì tách phần phân tích + đồ thị sang slide mới; hai đồ thị cân đối cùng khung, cột dự phóng gạch chéo.
+16. Bỏ chữ nhỏ ghi chú/caveat cuối slide và dưới đồ thị, bỏ note diễn giải, không dải fill dưới tiêu đề; tiêu đề slide là kết luận (trừ trang 2), phân tích chuyên sâu nhiều insight hướng tích cực, rủi ro chỉ ở phần rủi ro.
+17. Đồ thị theo chuỗi thời gian thay vì một thời điểm khi mô hình có chuỗi năm; một thời điểm chỉ cho cơ cấu sở hữu/cầu nối định giá tại ngày chốt. Số khóa báo cáo giữ nguyên, lệch số mô hình báo riêng ngoài báo cáo, không tự đổi.
