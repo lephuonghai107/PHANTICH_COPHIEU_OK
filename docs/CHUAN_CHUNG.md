@@ -2,6 +2,10 @@
 
 Chuẩn chung áp cho mọi báo cáo phân tích cổ phiếu ASEANSC Research. Điểm riêng của từng mã nằm ở `docs/ma-co-phieu/<MÃ>.md` (mục lục: `docs/ma-co-phieu/README.md`); khi file từng mã khác chuẩn chung ở điểm đã nêu rõ, áp file từng mã. Chuẩn này hợp nhất chuẩn mẫu DHC 38 trang và chuẩn trình bày chốt từ mẫu BCM 45 trang ngày 29/12/2026.
 
+## 0. Đầu vào bắt buộc trước khi phân tích
+
+Thông tin, dữ liệu trích xuất, brief và giọng văn theo mã lấy từ repo [vn-equity-report-intelligence](https://github.com/lephuonghai107/vn-equity-report-intelligence) trước khi viết bất kỳ dòng phân tích nào: chạy `python scripts/lay_thong_tin_co_phieu.py <MÃ> --pipeline` ở gốc repo này (hoặc đọc tay `knowledge/<MÃ>/BRIEF.md`, `knowledge/<MÃ>/VOICE_PROFILE.md`, `knowledge/VOICE_PROFILE_TONG.md`, `knowledge/<MÃ>/reports/*.json`, `knowledge/index.json` trong repo đầu vào). Thiếu mã/dữ kiện cũ thì sinh mới bằng pipeline/crawl của repo đầu vào, không bỏ qua. Giá mục tiêu/khuyến nghị trích xuất chỉ là khoảng tham chiếu đối soát với mô hình nhà, không chép thành quan điểm nhà, không nêu tên công ty chứng khoán nguồn trên slide; giọng văn học được là cách lập luận, không sao chép nguyên văn, chuẩn wording mục 6 luôn thắng thói quen đo được. Chi tiết: `TICH_HOP_DU_LIEU_GIONG_VAN.md` và `../AGENTS.md`.
+
 ## 1. Flow chương mục chuẩn
 
 Thứ tự cố định, không đảo chương:

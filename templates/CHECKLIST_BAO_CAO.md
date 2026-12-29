@@ -1,7 +1,15 @@
 # Checklist nghiệm thu báo cáo
 
-Chuẩn chung: `docs/CHUAN_CHUNG.md`; điểm riêng mã đang làm: `docs/ma-co-phieu/<MÃ>.md`.
+Chuẩn chung: `docs/CHUAN_CHUNG.md`; điểm riêng mã đang làm: `docs/ma-co-phieu/<MÃ>.md`; đầu vào: `docs/TICH_HOP_DU_LIEU_GIONG_VAN.md`.
 
+Đầu vào từ vn-equity-report-intelligence (trước khi viết):
+- [ ] Đã lấy gói đầu vào của mã (`scripts/lay_thong_tin_co_phieu.py <MÃ> --pipeline` hoặc đọc tay brief/giọng/dữ liệu trích xuất); ngày gom và ngày báo cáo nguồn mới nhất đã ghi ở hồ sơ làm việc ngoài báo cáo
+- [ ] Đã đọc `BRIEF.md` + `VOICE_PROFILE.md` của mã + `VOICE_PROFILE_TONG.md`; giọng viết khớp hồ sơ (kết luận có số, chuỗi nhân quả, mật độ số), không sao chép nguyên văn nguồn
+- [ ] Khoảng giá mục tiêu/khuyến nghị/dự phóng trích xuất đã đối soát với mô hình nhà; độ lệch giải thích được bằng giả định, không chép quan điểm nguồn
+- [ ] Thiếu dữ kiện trong brief/JSON đã bổ sung từ báo cáo tài chính/công bố thông tin/mô hình nhà, hoặc ghi rõ còn mở ngoài báo cáo; không bịa số, trường trống không thành số 0
+- [ ] Không nêu tên công ty chứng khoán nguồn, không note truy vết nguồn trên slide
+
+Trình bày đầu ra:
 - [ ] Bìa sạch, không note/badge, khuyến nghị và vùng giá rõ
 - [ ] Trang 2 đúng format mẫu, phân tích sâu hướng tích cực
 - [ ] Mục lục đủ chương, dòng kết luận, liên kết đúng trang

@@ -1,0 +1,71 @@
+# AGENTS.md — quy tắc làm việc với repo này
+
+Repo này là **chuẩn đầu ra** của quy trình phân tích cổ phiếu ASEANSC Research:
+chuẩn chung, chuẩn riêng từng mã, ràng buộc thiết kế, checklist nghiệm thu.
+**Đầu vào** — thông tin, dữ liệu trích xuất, brief và giọng văn theo từng mã —
+nằm ở repo [vn-equity-report-intelligence](https://github.com/lephuonghai107/vn-equity-report-intelligence).
+Hai repo là một hệ thống: không phân tích cổ phiếu chỉ từ repo này, và không
+trình bày báo cáo chỉ từ repo kia. Chi tiết tích hợp:
+[`docs/TICH_HOP_DU_LIEU_GIONG_VAN.md`](docs/TICH_HOP_DU_LIEU_GIONG_VAN.md);
+manifest máy đọc: [`intelligence/source.json`](intelligence/source.json).
+
+## Khi được yêu cầu phân tích một cổ phiếu — thứ tự bắt buộc
+
+1. **Lấy đầu vào từ vn-equity-report-intelligence trước khi viết bất kỳ dòng
+   phân tích nào.** Chạy script tích hợp (tự clone/cập nhật repo đầu vào vào
+   `.cache/`, gom gói dữ liệu theo mã):
+
+   ```bash
+   python scripts/lay_thong_tin_co_phieu.py <MÃ>            # chỉ lấy gói đã có
+   python scripts/lay_thong_tin_co_phieu.py <MÃ> --pipeline # thiếu/cũ thì tải + trích xuất + học giọng + brief
+   ```
+
+   Trên Windows: `scripts\lay_thong_tin_co_phieu.bat <MÃ> --pipeline`.
+   Không chạy được script thì clone/pull trực tiếp
+   `https://github.com/lephuonghai107/vn-equity-report-intelligence` và đọc
+   tay các file ở bước 2.
+2. **Đọc đủ bốn lớp đầu vào của mã** trong repo đầu vào:
+   `knowledge/<MÃ>/BRIEF.md` (khoảng tham chiếu, chủ đề lặp lại, thiếu dữ
+   kiện), `knowledge/<MÃ>/VOICE_PROFILE.md` + `knowledge/VOICE_PROFILE_TONG.md`
+   (giọng văn), `knowledge/<MÃ>/reports/*.json` (dữ liệu trích xuất từng báo
+   cáo: khuyến nghị, giá mục tiêu, dự phóng, động lực, rủi ro) và
+   `knowledge/index.json` (chỉ mục toàn kho, kiểm tra độ mới). Báo cáo ngành
+   liên quan nằm ở `knowledge/<ngành>/` khi đã sinh.
+3. **Thiếu mã hoặc dữ kiện cũ thì sinh mới, không bỏ qua:** chạy pipeline của
+   repo đầu vào (`python -m report_intel.cli pipeline --tickers <MÃ>`), hoặc
+   crawl đa nguồn (`crawl --source ... --tickers <MÃ>`), hoặc nạp discovery
+   bundle theo `docs/CRAWL_SUPPLEMENT.md` của repo đó. Chỉ tải tài liệu công
+   khai, tôn trọng robots.txt/giới hạn tốc độ, không vượt đăng nhập/paywall.
+4. **Đối chiếu thứ tự ưu tiên số liệu:** số đã khóa của báo cáo/mô hình nhà
+   (`docs/ma-co-phieu/<MÃ>.md` nếu có) thắng nguồn gốc chính thức (báo cáo tài
+   chính, công bố thông tin), thắng dữ liệu trích xuất trong
+   vn-equity-report-intelligence. Giá mục tiêu/khuyến nghị trích xuất chỉ là
+   **khoảng tham chiếu đối soát**, không bao giờ chép thành quan điểm nhà;
+   lệch nhau phải giải thích được bằng giả định của mô hình nhà.
+5. **Viết theo giọng đã học, trình bày theo chuẩn repo này:** giọng văn lấy từ
+   `VOICE_PROFILE` (kết luận có số ở đầu, chuỗi hiện tượng → nguyên nhân → số
+   liệu → hệ quả → ngưỡng theo dõi, mật độ số, cân bằng khẳng định/phòng thủ)
+   nhưng chuẩn nhà luôn thắng thói quen đo được khi xung đột. Cấu trúc, flow
+   chương, trang 2, đồ thị, wording theo `docs/CHUAN_CHUNG.md` + điểm riêng
+   `docs/ma-co-phieu/<MÃ>.md` (chưa có file mã thì tạo theo
+   `docs/ma-co-phieu/README.md` sau khi chốt bản tham chiếu).
+6. **Nghiệm thu bằng `templates/CHECKLIST_BAO_CAO.md`**, gồm cả mục kiểm tra
+   đầu vào: đã đọc brief/giọng/dữ liệu của mã, ngày chốt dữ kiện rõ, thiếu dữ
+   kiện đã bổ sung từ nguồn gốc hoặc ghi rõ còn thiếu ngoài báo cáo.
+
+## Ranh giới không được vượt
+
+- Không nêu tên công ty chứng khoán nguồn trên slide/báo cáo xuất bản.
+  `source_internal` trong JSON trích xuất chỉ để truy vết nội bộ.
+- Không sao chép nguyên văn câu, đoạn, tiêu đề hay cấu trúc độc quyền của báo
+  cáo nguồn. Học cách lập luận và viết, viết lại bằng số liệu của mình.
+- Không bịa số. Trường trích xuất trống nghĩa là chưa đọc được: bổ sung từ
+  nguồn gốc hoặc ghi rõ thiếu dữ kiện ngoài báo cáo, không tự điền.
+- Phân biệt thực tế / dự phóng / giả định / chưa kiểm chứng; dự phóng kèm
+  so sánh cùng kỳ (YoY); rủi ro ở chương riêng kèm ngưỡng kích hoạt.
+- Không commit vào repo này: PDF/DOCX báo cáo bên thứ ba, text toàn văn, thư
+  mục `.cache/` (bản clone repo đầu vào) và gói dữ liệu sinh ra khi chạy
+  script — đã có trong `.gitignore`.
+- Báo cáo xuất ra là sản phẩm hoàn chỉnh: không note nội bộ, không nhãn QA,
+  không ghi "theo repo X" lên slide. Truy vết nguồn nằm ở hồ sơ làm việc
+  ngoài báo cáo.

@@ -11,6 +11,7 @@ Mỗi mã cổ phiếu có một file chuẩn riêng trong thư mục này. Chu�
 
 ## Cách thêm mã mới
 
+0. Lấy đầu vào của mã từ repo [vn-equity-report-intelligence](https://github.com/lephuonghai107/vn-equity-report-intelligence) trước: `python scripts/lay_thong_tin_co_phieu.py <MÃ> --pipeline` ở gốc repo này để có brief, giọng văn và dữ liệu trích xuất của mã (chi tiết `../TICH_HOP_DU_LIEU_GIONG_VAN.md`). Mã chưa có trong kho đầu vào thì pipeline sinh mới; không tạo file chuẩn riêng từ suy đoán.
 1. Tạo file `docs/ma-co-phieu/<MÃ>.md` theo khung: bản tham chiếu và ngày chốt; quan điểm/giá mục tiêu/vùng giá đã khóa (mốc tham chiếu, ghi rõ ngày chốt số); flow trang cụ thể của bản tham chiếu; điểm trình bày riêng của mã (trang 2, đồ thị chuỗi thời gian đặc thù, chương đặc thù); lệch số mô hình cần báo riêng nếu có.
 2. Chỉ ghi điểm riêng của mã; phần đã có ở `../CHUAN_CHUNG.md` thì trỏ tới, không chép lại.
 3. Thêm một dòng vào bảng danh sách mã ở trên và cập nhật `README.md` gốc nếu cần.

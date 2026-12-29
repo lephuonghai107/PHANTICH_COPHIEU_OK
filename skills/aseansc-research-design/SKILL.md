@@ -6,6 +6,23 @@ cầu thiết kế/trình bày lại trang báo cáo, trang bìa, mục lục, p
 ASEANSC Research. Đọc `references/ASEANSC_Equity_Industry_Research_Design_System_V2.md`
 khi cần thông số chi tiết; file này là bản vận hành rút gọn + gu của người dùng.
 
+## Bước 0 — Lấy đầu vào từ vn-equity-report-intelligence (bắt buộc khi phân tích cổ phiếu)
+
+Skill này giữ chuẩn trình bày đầu ra. Thông tin, dữ liệu trích xuất, brief và
+giọng văn theo mã nằm ở repo
+[vn-equity-report-intelligence](https://github.com/lephuonghai107/vn-equity-report-intelligence).
+Trước khi phân tích/viết cho một mã: đọc `AGENTS.md` +
+`docs/TICH_HOP_DU_LIEU_GIONG_VAN.md` ở gốc repo PHANTICH_COPHIEU_OK, chạy
+`python scripts/lay_thong_tin_co_phieu.py <MÃ> --pipeline` để gom gói
+`du_lieu_<MÃ>.md` (brief, giọng văn mã + tổng, dữ liệu trích xuất từng báo
+cáo), hoặc đọc tay `knowledge/<MÃ>/BRIEF.md`, `VOICE_PROFILE.md`,
+`knowledge/VOICE_PROFILE_TONG.md`, `knowledge/<MÃ>/reports/*.json` trong repo
+đầu vào. Thiếu/cũ thì sinh mới bằng pipeline/crawl của repo đầu vào. Giá mục
+tiêu/khuyến nghị trích xuất chỉ là khoảng tham chiếu đối soát với mô hình nhà,
+không chép thành quan điểm nhà, không nêu tên công ty chứng khoán nguồn trên
+slide, không sao chép nguyên văn — học giọng lập luận, viết bằng số của mình,
+chuẩn wording của skill này thắng thói quen đo được khi xung đột.
+
 ## Gu thẩm mỹ đã học từ người dùng (ưu tiên cao nhất)
 
 1. **Ruột báo cáo = infographic dày đặc, thật wow.** Không tối giản. Panel thanh

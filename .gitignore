@@ -1,0 +1,11 @@
+# Bản clone repo đầu vào vn-equity-report-intelligence (script tích hợp tự lấy)
+.cache/
+
+# Gói dữ liệu gom theo mã khi chạy scripts/lay_thong_tin_co_phieu.py
+du_lieu_*.md
+
+# Báo cáo bên thứ ba và text toàn văn: không commit vào repo chuẩn trình bày
+data/
+*.pdf
+!mau/*.pdf
+__pycache__/
