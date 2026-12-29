@@ -147,3 +147,25 @@ tích, title và đồ thị không được quá sát nhau.
   subtitle → khối phân tích → title đồ thị → đồ thị/bảng → footer, mỗi tầng
   có khoảng thở rõ ràng; không ép sát để lấp trang, cũng không để dải trắng
   lớn. Hai cột văn cân bằng, hai đồ thị cùng baseline đáy, lề nhất quán.
+
+## Trang khuyến cáo sử dụng — mẫu bắt buộc
+
+Mẫu người dùng gửi 29/12/2026: nền trắng phía trên, logo ASEAN Securities
+đen góc trên phải; "THÔNG TIN LIÊN HỆ" đen bold; "Công ty Cổ phần chứng
+khoán ASEAN" xanh đậm bold; Địa chỉ: Tầng 4,5,6,7 số 3 Đặng Thái Thân, Cửa
+Nam, Hà Nội; Website: www.aseansc.com.vn | Hotline: 1900 638 088; Email:
+research@aseansc.com.vn. Khối xanh đậm #014012 cắt chéo từ khoảng giữa
+trang xuống đáy; "KHUYẾN CÁO SỬ DỤNG" trắng bold và đoạn văn nguyên văn:
+"Bản báo cáo này bao gồm các nhận định chủ quan và dựa trên nguồn thông
+tin tin cậy và cơ sở phân tích chi tiết, cẩn trọng. ASEANSC không đảm bảo
+sự chính xác và đầy đủ của các nguồn thông tin này đồng thời bản báo cáo
+này được chuẩn bị cho mục đích duy nhất là cung cấp thông tin và không
+nhằm đưa ra bất kỳ đề nghị hay hướng dẫn ra quyết định cụ thể nào. Người
+sử dụng báo cáo nên xem báo cáo này như một nguồn tham khảo khi đưa ra
+quyết định và phải chịu toàn bộ trách nhiệm đối với quyết định của chính
+mình. Các quan điểm và ước tính trong đánh giá của chúng tôi có giá trị
+đến ngày ra báo cáo và có thể thay đổi mà không cần báo cáo trước. Bản báo
+cáo này được giữ bản quyền ASEANSC. Mọi sự sao chép, chuyển giao hoặc sửa
+đổi trong bất kỳ trường hợp nào mà không có sự đồng ý của ASEANSC đều
+trái luật." Góc dưới phải "ĐIỀU KHOẢN SỬ DỤNG" trắng bold. Không số trang,
+không ảnh minh họa, không đoạn chuyên viên phân tích trên trang này.
