@@ -106,3 +106,32 @@ buộc.
 - File logo gốc do người dùng cung cấp là nguồn duy nhất; khi dựng báo cáo
   phải xử lý nền trong suốt và bản trắng từ file đó, kiểm tra trực quan
   từng vị trí đặt logo trước khi bàn giao.
+
+## Nghiệm thu production — đóng lỗi P0 trước phát hành
+
+Rút từ rà soát ngoài báo cáo HPG 29/12/2026 (82/100, HOLD). Trước khi coi
+một báo cáo là bản chính/phát hành, bắt buộc đóng các lỗi sau:
+
+- Số tuyệt đối khóa theo báo cáo tài chính gốc; tỷ lệ tính từ số tuyệt đối,
+  chỉ làm tròn khi trình bày; không tính ngược từ tỷ lệ đã làm tròn.
+- Phân biệt LNST hợp nhất và LNST cổ đông công ty mẹ xuyên suốt; EPS tính
+  trên LNST lõi thuộc cổ đông mẹ sau khi trừ lợi ích cổ đông không kiểm
+  soát và khoản một lần thuộc mẹ; EPS chuẩn hóa ghi rõ là EPS quy đổi.
+- BVPS phải có cầu nối biến động vốn chủ sở hữu (lợi nhuận, cổ tức, thay
+  đổi vốn) từ kỳ báo cáo gần nhất; không dùng BVPS hàm ý chưa chứng minh
+  làm neo P/B hay vùng tích lũy.
+- Dự phóng tái lập được: sản lượng theo sản phẩm → giá bán → doanh thu →
+  lợi nhuận gộp → chi phí → EBITDA/khấu hao → tài chính ròng → thuế → NCI
+  → EPS, có Excel hậu kiểm công thức sống.
+- Định giá công bố trọng số, thời hạn, đầu vào đã khóa; không chỉnh ngược
+  giả định để giữ giá mục tiêu; EV/EBITDA trình bày nợ ròng và EBITDA
+  chuẩn hóa; phân tích kỳ vọng hàm ý từ thị giá và phần upside đến từ tái
+  định giá.
+- Kịch bản tiêu cực phải gồm cả EPS giảm và bội số co hẹp, có kịch bản giá
+  dưới thị giá hiện tại.
+- Khoản một lần ghi rõ tên giao dịch, thời điểm, bản chất, trước/sau thuế,
+  phạm vi hợp nhất hay cổ đông mẹ.
+- Phụ lục nguồn theo loại nguồn, ngày, kỳ dữ liệu và tiêu chí lựa chọn;
+  vẫn không nêu tên công ty chứng khoán nguồn trên slide.
+- Dòng tiền tự do sau capex, nợ ròng/EBITDA, ROIC và khả năng giảm nợ là
+  phần bắt buộc khi luận điểm dựa trên chu kỳ đầu tư lớn.
