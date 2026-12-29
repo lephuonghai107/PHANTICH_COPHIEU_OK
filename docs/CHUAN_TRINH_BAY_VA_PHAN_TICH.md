@@ -85,3 +85,24 @@ disclaimer, không ngoại lệ:
 - Cấm: câu sáo rỗng kiểu "triển vọng tích cực nhờ nhiều yếu tố thuận lợi"
   mà không nêu yếu tố, số liệu và cơ chế; tính từ thay cho bằng chứng; lặp
   lại số trên đồ thị mà không diễn giải ý nghĩa đầu tư.
+
+## Logo ASEAN Securities — bắt buộc dùng bản người dùng gửi
+
+Yêu cầu người dùng 29/12/2026: dùng logo ASEAN Securities do người dùng gửi
+(biểu tượng bốn cánh đen + chữ "ASEAN SECURITIES / CÔNG TY CỔ PHẦN CHỨNG
+KHOÁN ASEAN"), trình bày thật hài hòa với background, lưu thành yêu cầu bắt
+buộc.
+
+- Mọi trang có logo: bìa, đầu trang nội dung, mục lục, trang liên hệ/
+  disclaimer. Không tự vẽ lại logo, không dùng logo khác, không đổi tỷ lệ,
+  không kéo giãn, không đổi màu thương hiệu ngoài hai bản đen/trắng.
+- Nền sáng/trắng: bản logo đen nguyên gốc, nền trong suốt, không hộp trắng,
+  không viền.
+- Nền tối/ảnh bìa/panel xanh đậm: bản logo trắng suy ra từ đúng file gốc
+  (đảo màu, giữ nguyên hình khối và chữ), hòa vào background, tuyệt đối
+  không đặt logo trong hộp trắng trên nền tối.
+- Kích thước nhất quán theo loại trang, canh góc phải đầu trang nội dung,
+  đủ khoảng thở, không đè chữ/đồ thị, không bị cắt.
+- File logo gốc do người dùng cung cấp là nguồn duy nhất; khi dựng báo cáo
+  phải xử lý nền trong suốt và bản trắng từ file đó, kiểm tra trực quan
+  từng vị trí đặt logo trước khi bàn giao.

@@ -92,3 +92,7 @@ biên, kinh tế học đơn vị, độ nhạy định lượng, định giá �
   tích chuyên sâu có cơ sở, không sáo rỗng, insight lồng ghép tự nhiên và
   không ghi chữ "insights" vào báo cáo (yêu cầu bắt buộc 29/12/2026, chi
   tiết trong `docs/CHUAN_TRINH_BAY_VA_PHAN_TICH.md`).
+- Logo bắt buộc dùng bản ASEAN Securities người dùng gửi, hài hòa background:
+  bản đen nền trong suốt trên nền sáng, bản trắng hòa nền trên bìa/panel tối,
+  không hộp trắng, không tự vẽ lại (yêu cầu bắt buộc 29/12/2026, chi tiết
+  trong `docs/CHUAN_TRINH_BAY_VA_PHAN_TICH.md`).
