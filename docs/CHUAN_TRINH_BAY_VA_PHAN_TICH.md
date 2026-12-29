@@ -135,3 +135,15 @@ một báo cáo là bản chính/phát hành, bắt buộc đóng các lỗi sau
   vẫn không nêu tên công ty chứng khoán nguồn trên slide.
 - Dòng tiền tự do sau capex, nợ ròng/EBITDA, ROIC và khả năng giảm nợ là
   phần bắt buộc khi luận điểm dựa trên chu kỳ đầu tư lớn.
+
+## Nhịp dọc và title đồ thị — chỉnh chu, có khoảng thở
+
+Phản hồi người dùng 29/12/2026: bỏ gạch dưới các title đồ thị; phần phân
+tích, title và đồ thị không được quá sát nhau.
+
+- Title đồ thị: chữ đen bold sạch trên nền trắng, không gạch dưới, không
+  gạch vàng ngắn, không fill, không viền panel thừa.
+- Nhịp dọc cân đối và nhất quán mọi trang: breadcrumb/logo → title chính →
+  subtitle → khối phân tích → title đồ thị → đồ thị/bảng → footer, mỗi tầng
+  có khoảng thở rõ ràng; không ép sát để lấp trang, cũng không để dải trắng
+  lớn. Hai cột văn cân bằng, hai đồ thị cùng baseline đáy, lề nhất quán.
