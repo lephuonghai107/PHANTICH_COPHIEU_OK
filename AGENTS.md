@@ -69,3 +69,13 @@ manifest máy đọc: [`intelligence/source.json`](intelligence/source.json).
 - Báo cáo xuất ra là sản phẩm hoàn chỉnh: không note nội bộ, không nhãn QA,
   không ghi "theo repo X" lên slide. Truy vết nguồn nằm ở hồ sơ làm việc
   ngoài báo cáo.
+
+## Ra quyết định phương án — orchestra company 5 agents
+
+Khi bài toán cần nhiều phương án để người dùng chốt (hướng trình bày, cấu
+trúc, luận điểm, định giá), dùng prompt orchestra company 5 agents tại
+[`templates/PROMPT_ORCHESTRA_5_AGENTS.md`](templates/PROMPT_ORCHESTRA_5_AGENTS.md):
+5 agents tự phản biện và suy nghĩ với nhau, cuối cùng bàn giao các phương án
+để người dùng chốt; không note lý do, không thuyết minh, không giải trình,
+không note gì hết — mỗi phương án phải là một sản phẩm hoàn chỉnh và thuyết
+phục.
