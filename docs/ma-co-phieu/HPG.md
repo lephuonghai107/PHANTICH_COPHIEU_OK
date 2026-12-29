@@ -43,3 +43,24 @@ tiêu 28.700–38.900 đ/cp, trung vị 33.000 — chỉ đối soát).
 Thị phần trình bày dạng khoảng theo ước tính tổng hợp; EV/EBITDA, vốn lưu
 động hàm ý và lãi vay/tấn 2027F là ước tính theo giả định ghi rõ trong mô
 hình, chưa có dư nợ/tiền mặt gốc và khấu hao thực tế trong dữ kiện neo.
+
+## Cập nhật rà soát P0 — bản v6 (29/12/2026)
+
+Rà soát ngoài chấm bản v3 82/100 HOLD với 6 lỗi P0; bản v6 42 trang đã đóng
+cả sáu và tự chấm 90/100. Số khóa mới thay thế phần trên khi xung đột:
+
+- Khuyến nghị **MUA**, giá mục tiêu cơ sở **28.000 đ/cp** kỳ hạn 12 tháng
+  (+57,3% so với 17.800 đ/cp ngày 28/12/2026), vùng tích lũy
+  **16.500–19.000 đ/cp**. Mục tiêu hạ từ 29.000 do tính lại trung thực,
+  không chỉnh ngược giả định.
+- EPS lõi cổ đông mẹ 2027F **3.442 đ/cp** (LNST lõi mẹ 29.062 tỷ đồng sau
+  NCI ước tính 250 tỷ đồng); LNST lõi mẹ 2026F/2028F 26.296/32.271 tỷ đồng.
+- BVPS cuối 2026F **18.420 đ/cp** theo cầu nối vốn chủ mẹ 148.795 tỷ đồng
+  tại 30/09/2026 cộng LNST mẹ Q4/2026F 6.724 tỷ đồng, không cổ tức tiền
+  mặt trong quý IV/2026.
+- Định giá pha trộn 50/50: P/E 8,5 lần cho 29.257 đ/cp, P/B 1,45 lần cho
+  26.709 đ/cp, bình quân 27.984 đ/cp làm tròn 28.000 đ/cp.
+- Kịch bản suy giảm thật: EPS 2.600 đ/cp, P/E 5,5 lần cho 14.300 đ/cp,
+  thấp hơn thị giá 19,7%.
+- Giới hạn còn lại: PDF chưa có lớp chữ chọn được; tiền/tiền gửi, khấu
+  hao, thuế hiệu dụng và NCI dự phóng là giả định minh bạch trong mô hình.
