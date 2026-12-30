@@ -53,6 +53,21 @@ manifest máy đọc: [`intelligence/source.json`](intelligence/source.json).
    đầu vào: đã đọc brief/giọng/dữ liệu của mã, ngày chốt dữ kiện rõ, thiếu dữ
    kiện đã bổ sung từ nguồn gốc hoặc ghi rõ còn thiếu ngoài báo cáo.
 
+## Gói tri thức cổ phiếu ngân hàng trong repo — bắt buộc với mã ngân hàng
+
+Từ 30/12/2026 repo chứa gói chắt lọc từ 18 báo cáo ngân hàng chủ sở hữu cung
+cấp (11 báo cáo cập nhật ACB, BID, BVB, CTG, HDB, MBB, MSB, STB, VCB×2, VPB +
+7 báo cáo ngành) tại `knowledge/ngan-hang/`: dữ liệu từng mã, bối cảnh ngành,
+hồ sơ giọng văn chuyên viên phân tích đo được kèm mẫu câu, khung dữ liệu bắt
+buộc và chuẩn định giá P/B + RI. Khi phân tích **một mã ngân hàng**, đọc gói
+theo thứ tự trong `knowledge/ngan-hang/README.md` **trước khi viết**, đồng
+thời vẫn lấy gói đầu vào vn-equity-report-intelligence để cập nhật số mới hơn.
+Phân tầng độ mới T1–T4 và cổng dữ liệu trong
+`knowledge/ngan-hang/03-khung-du-lieu-bat-buoc-va-dinh-gia.md` là bắt buộc;
+EPS/BVPS/giá mục tiêu phải điều chỉnh pha loãng vốn; số `[không chắc]` bị
+chặn khỏi sản phẩm; khuyến nghị/giá mục tiêu trong gói chỉ là tham chiếu đối
+soát tại mốc báo cáo, không phải quan điểm nhà.
+
 ## Ranh giới không được vượt
 
 - Không nêu tên công ty chứng khoán nguồn trên slide/báo cáo xuất bản.
@@ -65,7 +80,9 @@ manifest máy đọc: [`intelligence/source.json`](intelligence/source.json).
   so sánh cùng kỳ (YoY); rủi ro ở chương riêng kèm ngưỡng kích hoạt.
 - Không commit vào repo này: PDF/DOCX báo cáo bên thứ ba, text toàn văn, thư
   mục `.cache/` (bản clone repo đầu vào) và gói dữ liệu sinh ra khi chạy
-  script — đã có trong `.gitignore`.
+  script — đã có trong `.gitignore`. Ngoại lệ duy nhất: gói chắt lọc
+  `knowledge/ngan-hang/` chủ sở hữu duyệt nạp 30/12/2026 (số liệu, luận
+  điểm, mẫu câu viết lại; không text toàn văn, không PDF nguồn).
 - Báo cáo xuất ra là sản phẩm hoàn chỉnh: không note nội bộ, không nhãn QA,
   không ghi "theo repo X" lên slide. Truy vết nguồn nằm ở hồ sơ làm việc
   ngoài báo cáo.

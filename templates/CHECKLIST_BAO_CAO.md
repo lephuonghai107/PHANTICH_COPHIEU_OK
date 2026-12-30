@@ -31,3 +31,9 @@ Trình bày đầu ra:
 - [ ] Không chữ nhỏ ghi chú/caveat cuối slide, không note diễn giải, không dải fill dưới tiêu đề
 - [ ] Số khóa giữ nguyên; lệch số mô hình đã báo riêng ngoài báo cáo
 - [ ] Đã đối chiếu file chuẩn riêng của mã trong `docs/ma-co-phieu/` trước khi dựng
+
+Riêng mã ngân hàng (gói tri thức 30/12/2026):
+- [ ] Đã đọc `knowledge/ngan-hang/` theo thứ tự README của gói; phân tầng độ mới T1–T4 đã áp, dự báo kỳ cũ không làm dự phóng hiện tại
+- [ ] Cổng dữ liệu ngân hàng đủ mục (tín dụng/hạn mức, CASA, NIM, thu ngoài lãi, CIR, NPL/bao phủ/dự phòng, CAR/tăng vốn, cầu nối LNST, P/B–ROE–Ke) hoặc mục thiếu ghi rõ ngoài báo cáo
+- [ ] EPS/BVPS/giá mục tiêu đã điều chỉnh cổ tức cổ phiếu/phát hành; định giá nêu BVPS năm nào, P/B mục tiêu, Ke, ROE bền vững, độ nhạy biến số quyết định
+- [ ] Giọng văn đạt hồ sơ đo được (≥3/4 câu có số, kết luận–bằng chứng–cơ chế–hệ quả–ngưỡng), không tên CTCK nguồn trên slide, số `[không chắc]` không vào sản phẩm

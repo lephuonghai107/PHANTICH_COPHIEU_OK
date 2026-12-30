@@ -114,3 +114,22 @@ xuất bản. Trường trích xuất trống là chưa đọc được, không 
 - Đổi đường dẫn/cấu trúc `knowledge/` hoặc CLI ở repo đầu vào: cập nhật đồng
   bộ `intelligence/source.json`, script `scripts/lay_thong_tin_co_phieu.py`
   và tài liệu này trong cùng một lần sửa.
+
+## 6. Gói tri thức ngân hàng trong repo (nạp 30/12/2026)
+
+Bổ sung cho đầu vào vn-equity-report-intelligence, repo này giữ gói chắt lọc
+`knowledge/ngan-hang/` từ 18 báo cáo ngân hàng chủ sở hữu cung cấp (11 cập
+nhật cổ phiếu ACB, BID, BVB, CTG, HDB, MBB, MSB, STB, VCB×2, VPB + 7 báo cáo
+ngành 2023–2027): dữ liệu từng mã và ngành kèm ngày/mẫu/định nghĩa, hồ sơ
+giọng văn đo được (câu trung vị 32 từ, 79,7% câu chứa số) kèm mẫu câu theo
+chức năng, khung phân tích/cầu nối dự báo/định giá P/B + RI và cổng dữ liệu
+bắt buộc. Mục đích: khắc phục thiếu dữ liệu và giọng văn chưa giống chuyên
+viên phân tích khi kho đầu vào chưa có mã hoặc brief còn mỏng.
+
+Thứ tự dùng với mã ngân hàng: đọc gói theo `knowledge/ngan-hang/README.md`
+trước khi viết, vẫn chạy script lấy đầu vào để cập nhật số mới hơn gói, đối
+soát `bang-tham-chieu.csv` với mô hình nhà. Phân tầng độ mới T1–T4 trong gói
+quy định số nào được làm hiện trạng, số nào chỉ là lịch sử/giọng văn; số
+`[không chắc]` bị chặn khỏi sản phẩm; tên công ty chứng khoán nguồn trong gói
+chỉ để truy vết nội bộ, không lên slide. Gói là bản chắt lọc chủ sở hữu duyệt
+nạp — không chứa PDF/text toàn văn báo cáo nguồn.

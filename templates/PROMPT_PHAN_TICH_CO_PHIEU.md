@@ -29,7 +29,11 @@ Bắt buộc theo thứ tự:
 5. Trình bày theo docs/CHUAN_CHUNG.md và docs/ma-co-phieu/<MÃ>.md nếu có
    (chưa có thì nêu rõ điểm riêng cần chốt). Nghiệm thu bằng
    templates/CHECKLIST_BAO_CAO.md trước khi giao, gồm mục đầu vào.
-6. Báo cáo giao ra là sản phẩm hoàn chỉnh, không note nội bộ. Ngoài báo cáo,
+6. Nếu <MÃ> là ngân hàng: đọc thêm gói knowledge/ngan-hang/ của repo
+   PHANTICH_COPHIEU_OK theo README của gói (dữ liệu từng mã, bối cảnh ngành,
+   giọng văn mẫu câu, cổng dữ liệu/định giá P/B + RI), áp phân tầng độ mới
+   T1–T4, điều chỉnh EPS/BVPS theo pha loãng vốn, không dùng số [không chắc].
+7. Báo cáo giao ra là sản phẩm hoàn chỉnh, không note nội bộ. Ngoài báo cáo,
    báo riêng: ngày chốt dữ kiện, báo cáo nguồn mới nhất ngày nào, thiếu dữ
    kiện nào còn mở, độ lệch định giá nhà so với khoảng tham chiếu và lý do.
 ```

@@ -23,6 +23,7 @@ Repo này là **chuẩn đầu ra**. Thông tin, dữ liệu trích xuất, brie
 - `docs/TOI_UU_BO_CUC_QA.md` — quy trình tối ưu bố cục và kiểm tra trước bàn giao.
 - `templates/CHECKLIST_BAO_CAO.md` — checklist nghiệm thu từng báo cáo.
 - `mau/` — báo cáo mẫu.
+- `knowledge/ngan-hang/` — gói tri thức cổ phiếu ngân hàng nạp 30/12/2026 từ 18 báo cáo chủ sở hữu cung cấp: dữ liệu từng mã ACB/BID/BVB/CTG/HDB/MBB/MSB/STB/VCB/VPB, bối cảnh ngành, giọng văn chuyên viên + mẫu câu, cổng dữ liệu và chuẩn định giá P/B + RI; bắt buộc đọc khi phân tích mã ngân hàng.
 
 ## Nguyên tắc cốt lõi
 Báo cáo xuất ra là sản phẩm hoàn chỉnh; phân tích sâu, tự nhiên, hướng tích cực nhất quán, rủi ro ở phần riêng; mỗi slide hai đồ thị liên quan, không lặp, không chữ đè; dự phóng kèm so sánh cùng kỳ; slide thời gian dùng dòng thời gian; không bịa số liệu. Flow chuẩn: bìa → trang 2 tóm tắt đầu tư → mục lục → giới thiệu doanh nghiệp → cơ cấu sở hữu → mô hình kinh doanh → hệ sinh thái → chuỗi giá trị → vị thế ngành/cạnh tranh → tài chính → triển vọng/dự phóng → luận điểm → định giá/khuyến nghị → rủi ro/kiểm chứng riêng → phụ lục → liên hệ/khuyến cáo không số trang. Đồ thị trình bày theo chuỗi thời gian khi mô hình có chuỗi năm; chi tiết tại `docs/CHUAN_CHUNG.md`, điểm riêng từng mã tại `docs/ma-co-phieu/`.
