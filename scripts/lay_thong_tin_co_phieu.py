@@ -85,13 +85,22 @@ def missing_parts(inputs: dict) -> list[str]:
     return missing
 
 
-def run_pipeline(intel_dir: Path, ticker: str) -> bool:
-    """Chạy pipeline của repo đầu vào để tải + trích xuất + học giọng + brief."""
+def run_pipeline(intel_dir: Path, ticker: str, refresh: bool = False) -> bool:
+    """Chạy pipeline repo đầu vào, ưu tiên dùng lại dữ liệu đã có.
+
+    Mục tiêu 10 báo cáo mới nhất/mã: kho đã đủ thì pipeline bỏ qua tải,
+    chỉ trích xuất phần mới và sinh lại brief/giọng từ kho. Chỉ khi
+    refresh=True mới quét lại nguồn tìm báo cáo mới hơn, và báo cáo đã
+    biết vẫn không bị tải lại.
+    """
     env = dict(os.environ)
     src = str(intel_dir / "src")
     env["PYTHONPATH"] = src + (os.pathsep + env["PYTHONPATH"] if env.get("PYTHONPATH") else "")
-    code = run([sys.executable, "-m", "report_intel.cli", "pipeline", "--tickers", ticker],
-               cwd=intel_dir, env=env)
+    cmd = [sys.executable, "-m", "report_intel.cli", "pipeline",
+           "--tickers", ticker, "--max-per-ticker", "10"]
+    if refresh:
+        cmd.append("--refresh")
+    code = run(cmd, cwd=intel_dir, env=env)
     if code != 0:
         print("CẢNH BÁO: pipeline kết thúc với mã lỗi. Kiểm tra log phía trên; "
               "phần dữ liệu đã sinh (nếu có) vẫn được gom vào gói.")
@@ -221,7 +230,9 @@ def main() -> int:
     parser.add_argument("--sector", default=None,
                         help="Mã ngành trong knowledge/ của repo đầu vào, ví dụ ngan-hang, thep")
     parser.add_argument("--pipeline", action="store_true",
-                        help="Thiếu dữ liệu thì chạy pipeline repo đầu vào để tải/trích xuất/học giọng/brief")
+                        help="Thiếu dữ liệu thì chạy pipeline repo đầu vào (dùng lại kho đã có, chỉ tải phần còn thiếu)")
+    parser.add_argument("--refresh", action="store_true",
+                        help="Cùng --pipeline: quét lại nguồn tìm báo cáo mới hơn; mặc định dùng lại dữ liệu đã có")
     parser.add_argument("--intel-dir", default=None,
                         help="Thư mục repo đầu vào sẵn có (mặc định .cache/vn-equity-report-intelligence, "
                              "hoặc biến môi trường VN_EQUITY_INTEL_DIR)")
@@ -246,9 +257,12 @@ def main() -> int:
 
     inputs = ticker_inputs(intel_dir, ticker)
     missing = missing_parts(inputs)
-    if missing and args.pipeline:
-        print(f"Mã {ticker} còn thiếu {', '.join(missing)} — chạy pipeline repo đầu vào...")
-        run_pipeline(intel_dir, ticker)
+    if (missing or args.refresh) and args.pipeline:
+        reason = (f"còn thiếu {', '.join(missing)}" if missing
+                  else "kiểm tra báo cáo mới hơn (--refresh)")
+        print(f"Mã {ticker} {reason} — chạy pipeline repo đầu vào "
+              "(dùng lại kho đã có, chỉ tải phần còn thiếu/chưa từng có)...")
+        run_pipeline(intel_dir, ticker, refresh=args.refresh)
         inputs = ticker_inputs(intel_dir, ticker)
         missing = missing_parts(inputs)
     elif missing:

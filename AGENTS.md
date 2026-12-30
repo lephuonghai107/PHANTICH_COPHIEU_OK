@@ -17,7 +17,7 @@ manifest máy đọc: [`intelligence/source.json`](intelligence/source.json).
 
    ```bash
    python scripts/lay_thong_tin_co_phieu.py <MÃ>            # chỉ lấy gói đã có
-   python scripts/lay_thong_tin_co_phieu.py <MÃ> --pipeline # thiếu/cũ thì tải + trích xuất + học giọng + brief
+   python scripts/lay_thong_tin_co_phieu.py <MÃ> --pipeline # thiếu thì bổ sung phần thiếu, dùng lại kho đã có
    ```
 
    Trên Windows: `scripts\lay_thong_tin_co_phieu.bat <MÃ> --pipeline`.
@@ -31,11 +31,16 @@ manifest máy đọc: [`intelligence/source.json`](intelligence/source.json).
    cáo: khuyến nghị, giá mục tiêu, dự phóng, động lực, rủi ro) và
    `knowledge/index.json` (chỉ mục toàn kho, kiểm tra độ mới). Báo cáo ngành
    liên quan nằm ở `knowledge/<ngành>/` khi đã sinh.
-3. **Thiếu mã hoặc dữ kiện cũ thì sinh mới, không bỏ qua:** chạy pipeline của
-   repo đầu vào (`python -m report_intel.cli pipeline --tickers <MÃ>`), hoặc
-   crawl đa nguồn (`crawl --source ... --tickers <MÃ>`), hoặc nạp discovery
-   bundle theo `docs/CRAWL_SUPPLEMENT.md` của repo đó. Chỉ tải tài liệu công
-   khai, tôn trọng robots.txt/giới hạn tốc độ, không vượt đăng nhập/paywall.
+3. **Dữ liệu báo cáo đã có thì sử dụng lại, không tải mới (chốt
+   30/12/2026):** kiểm kê kho repo đầu vào trước (file `data/reports/`,
+   record `knowledge/<MÃ>/reports/`, brief/giọng văn). Đủ 10 báo cáo/mã
+   thì dùng lại toàn bộ, không quét nguồn lại; thiếu phần nào chỉ bổ sung
+   phần đó bằng pipeline (`pipeline --tickers <MÃ> --max-per-ticker 10`,
+   mặc định tự bỏ qua mã đã đủ), crawl đa nguồn hoặc discovery bundle.
+   Chỉ khi cần kiểm tra báo cáo mới hơn mới thêm `--refresh`, và khi đó
+   báo cáo đã biết vẫn không tải lại, chỉ báo cáo chưa từng có mới tải.
+   Chỉ tải tài liệu công khai, tôn trọng robots.txt/giới hạn tốc độ, không
+   vượt đăng nhập/paywall.
 4. **Đối chiếu thứ tự ưu tiên số liệu:** số đã khóa của báo cáo/mô hình nhà
    (`docs/ma-co-phieu/<MÃ>.md` nếu có) thắng nguồn gốc chính thức (báo cáo tài
    chính, công bố thông tin), thắng dữ liệu trích xuất trong
